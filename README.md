@@ -1,2 +1,26 @@
-# Smart-Posture-Corrector.-
-A wearable posture monitoring device using Arduino and a flex sensor to detect back bending and alert the user with a buzzer.
+
+# Smart Posture Corrector
+
+## Project Overview
+Smart Posture Corrector is a wearable device designed to monitor back posture and detect bending using an Arduino and a flex sensor.
+
+## How It Works
+The flex sensor detects changes in the back position. When the user bends for a certain period, the Arduino activates a buzzer to provide an alert.
+
+## Components
+- Arduino UNO
+- Flex Sensor
+- Buzzer
+- Breadboard
+- Jumper Wires
+- Vest
+- USB Cable
+
+## Main Features
+- Wearable posture monitoring.
+- Detects back bending.
+- Provides an audible alert.
+- Helps encourage better posture habits.
+
+## Project Type
+Hardware Project – Arduino
