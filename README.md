@@ -24,4 +24,4 @@ The flex sensor detects changes in the back position. When the user bends for a 
 
 ## Project Type
 Hardware Project – Arduino
-![Smart Posture Corrector](Screenshot%20_226128_224713_Gallery.%20jpg) 
+![Smart Posture Corrector](Screenshot_226128_224713_Gallery.jpg)
